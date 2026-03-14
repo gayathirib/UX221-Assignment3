@@ -32,6 +32,36 @@
     </url>
     <url>
         <loc>
+            http://localhost:8000/products/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/travel-backpack/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/packing-cubes-set/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/portable-water-bottle/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/travel-journal/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/products/camera-travel-bag/
+        </loc>
+    </url>
+    <url>
+        <loc>
             http://localhost:8000/category/uncategorized/
         </loc>
     </url>
